@@ -2,7 +2,7 @@ The Linux version of ACBR runs without a problem in Steam Deck's Desktop Mode, c
 
 ![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/3be94411-62f5-4589-8e60-89985c34069d)
 
-But to run it in **Gaming Mode** it's not enough to add it as a **Non-Steam Game** in Steam, pointing to the executable. Since version 3.2.6, ACBR can detect when it's running on the Deck and set things up so Steam chooses the right launch resolution in Gaming Mode allowing the program's window to expand to match the screen's native resolution, but you still also need to add the "**--no-sandbox**" command-line flag to the **launch options** for ACBR to properly work (or it gets stuck after hitting play and never starts).
+But to run it in **Gaming Mode** it's not enough to add it as a **Non-Steam Game** in Steam, pointing to the executable. Since version 3.2.6, ACBR can detect when it's running on the Deck and sets things up so Steam chooses the right launch resolution in Gaming Mode allowing the program's window to expand to match the screen's native resolution, but you still also need to add the "**--no-sandbox**" command-line flag to the **launch options** for ACBR to properly work (or it gets stuck after hitting play and never starts).
 
 ![acbr_steamdeck_20230829](https://github.com/binarynonsense/comic-book-reader/assets/8535921/6bbfb753-a4b3-4e46-8460-b54072f7af13)
 
