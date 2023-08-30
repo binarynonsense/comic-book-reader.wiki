@@ -4,7 +4,7 @@ ACBR is primarily designed to work with keyboard and mouse, but I've added some 
 - Left bumper / Right bumper: previous page / next page.
 - Left trigger / Right trigger: zoom page out / in.
 - Left stick (click): toggle full screen.
-- Right stick (click): switch scale mode.
+- Right stick (click): switch zoom mode.
 - Y button: first page.
 - A button: last page.
 
