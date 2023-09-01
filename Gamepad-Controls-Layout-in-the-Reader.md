@@ -1,4 +1,4 @@
-ACBR is primarily designed to work with keyboard and mouse, but I've added some gamepad support for some basic controls in the reader (may expand it in the future):
+ACBR is primarily designed to work with keyboard and mouse, but I've added gamepad support for some basic controls in the reader (may expand it in the future):
 
 - Right stick (up/down): move page (up / down).
 - Left bumper / Right bumper: previous page / next page.
