@@ -1,4 +1,4 @@
-Note: right now this is only available on the latest beta.
+Note: right now this is only available in the latest beta.
 
 ACBR can be launched using command line arguments:
 
