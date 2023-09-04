@@ -2,7 +2,7 @@ Note: right now this is only available in the latest beta.
 
 ACBR can be launched using command line arguments:
 
-`acbr-comic-book-reader [--flag(s)] [--option(s) [value]] [input_file_paths(s)]`
+`acbr-comic-book-reader [--flag(s)] [--option(s) [value]] [input_file_path(s)]`
 
 Here's a list of currently available flags and options:
 
