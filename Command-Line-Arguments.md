@@ -18,7 +18,7 @@ Here's a list of currently available flags and options:
      - values: `cbz`, `cb7`, `cbr` (if enabled in the preferences), `pdf`, `epub`.
    - `--output-folder`
      - action: sets the output folder to the provided value (if the selected tool has this option)
-     - values: a string representing a valid folder path.
+     - values: a valid folder path.
 
 Example:
 
