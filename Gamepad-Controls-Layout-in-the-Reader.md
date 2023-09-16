@@ -8,7 +8,7 @@ ACBR is primarily designed to work with keyboard and mouse, but I've added gamep
 - Y button: first page.
 - A button: last page.
 - Start: open/close a quick menu with buttons to open a gamepad controllable file browser, the history, toggle full screen or quit.
-- The modals (including the quick menu) and some of the tools (file browser and history) can now be controlled with the gamepad:
+- The modals (including the quick menu) and some of the tools (file browser and history) can be controlled with the gamepad:
     - Right stick, Left stick or D-Pad: change the currently focused input element (e.g. a UI button).
     - A button: interact with the currently focused input element (e.g. click a UI button).
     - B button: close the modal/tool (if possible at that moment).
