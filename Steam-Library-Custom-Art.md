@@ -1,3 +1,5 @@
+Made these to use in my Steam Deck and thought I would share them here in case someone finds them useful.
+
 * Grid:
 
 ![acbr_1](https://github.com/binarynonsense/comic-book-reader/assets/8535921/3da45958-1eb2-49b4-917d-a1465a44e0aa)
