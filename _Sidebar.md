@@ -3,4 +3,4 @@
 - [02. Running ACBR on the Steam Deck](https://github.com/binarynonsense/comic-book-reader/wiki/Running-ACBR-on-the-Steam-Deck)
 - [03. Gamepad Controls Layout in the Reader](https://github.com/binarynonsense/comic-book-reader/wiki/Gamepad-Controls-Layout-in-the-Reader)
 - [04. Command Line Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Command-Line-Arguments)
-- [05. Steam / Steam Deck Library Custom Art](https://github.com/binarynonsense/comic-book-reader/wiki/Steam-Library-Custom-Art)
+- [05. Steam Library Custom Art](https://github.com/binarynonsense/comic-book-reader/wiki/Steam-Library-Custom-Art)
