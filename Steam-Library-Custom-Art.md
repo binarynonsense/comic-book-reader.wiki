@@ -1,4 +1,4 @@
-Made these to use in my Steam Deck and thought I would share them here in case someone finds them useful.
+Made these simple custom images for ACBR, to use in the library of my Steam Deck, and thought I would share them here in case someone finds them useful.
 
 * Grid:
 
