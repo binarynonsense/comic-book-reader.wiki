@@ -8,3 +8,8 @@ Made these simple custom images for ACBR, to use in the library of my Steam Deck
 * Hero:
 
 ![acbr_3](https://github.com/binarynonsense/comic-book-reader/assets/8535921/ba1f0e08-f0ff-44d6-b0c2-74d861c9b5be)
+
+* Example:
+
+![acbr_sd_example](https://github.com/binarynonsense/comic-book-reader/assets/8535921/1e85d649-64b8-47fb-9017-4feb98cb9e0b)
+
