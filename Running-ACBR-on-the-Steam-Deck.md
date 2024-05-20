@@ -1,6 +1,6 @@
 # Desktop Mode
 
-The Linux version of ACBR runs without a problem in Steam Deck's **Desktop Mode**, clicking the executable (or the AppImage) starts the program.
+The Linux version of ACBR runs without a problem in Steam Deck's **Desktop Mode**, clicking the executable (or the AppImage) starts the program and files open correctly.
 
 ![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/3be94411-62f5-4589-8e60-89985c34069d)
 
