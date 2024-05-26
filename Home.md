@@ -8,7 +8,6 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 - [Basic Controls](https://github.com/binarynonsense/comic-book-reader/wiki/Basic-Controls).
 - [Screenshots](https://github.com/binarynonsense/comic-book-reader/wiki/Screenshots).
 - [Running ACBR on the Steam Deck](https://github.com/binarynonsense/comic-book-reader/wiki/Running-ACBR-on-the-Steam-Deck).
-- [Gamepad Controls Layout in the Reader](https://github.com/binarynonsense/comic-book-reader/wiki/Gamepad-Controls-Layout-in-the-Reader).
 - [Command Line Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Command-Line-Arguments)
 - [Steam Library Custom Art](https://github.com/binarynonsense/comic-book-reader/wiki/Steam-Library-Custom-Art)
 
