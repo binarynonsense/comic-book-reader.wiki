@@ -1,5 +1,5 @@
 - [Home](https://github.com/binarynonsense/comic-book-reader/wiki)
-- [01. Basic Controls](https://github.com/binarynonsense/comic-book-reader/wiki/Basic-Controls)
+- [01. Basic Controls & Gamepad Layout](https://github.com/binarynonsense/comic-book-reader/wiki/Basic-Controls-&-Gamepad-Layout)
 - [02. Screenshots](https://github.com/binarynonsense/comic-book-reader/wiki/Screenshots)
 - [03. Running ACBR on the Steam Deck](https://github.com/binarynonsense/comic-book-reader/wiki/Running-ACBR-on-the-Steam-Deck)
 - [04. Command Line Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Command-Line-Arguments)
