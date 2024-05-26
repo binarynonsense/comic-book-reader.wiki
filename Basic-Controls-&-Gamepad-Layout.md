@@ -1,4 +1,4 @@
-# Basic Controls:
+## Basic Controls:
 
 - Keys:
   - 'Right arrow' or 'Page down' to turn to the left page.
