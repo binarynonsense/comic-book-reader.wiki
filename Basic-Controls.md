@@ -1,0 +1,16 @@
+- Toolbar :
+  - Buttons: 'Open file', 'Previous page', 'Next page', 'Fit to width', 'Fit to height', 'Rotate counterclockwise', 'Rotate clockwise' and 'Toggle fullscreen'.
+  - Slider: use it to quickly go to any page in the book.
+- Keys:
+  - 'Right arrow' or 'Page down' to go the next page.
+  - 'Left arrow' or 'Page up' to go to the previous one.
+  - 'Up arrow' to scroll the page up, 'Down arrow' to scroll the page down.
+  - 'WASD' to scroll the page vertically and horizontally.
+  - 'F11' to toggle full-screen mode.
+  - 'Ctrl+O' to choose a file to open.
+  - 'Ctrl++' and 'Ctrl+-' to zoom in or zoom out the view. 'Ctrl+0' to reset it.
+- Mouse:
+  - 'Scroll wheel' scrolls the page up and down.
+  - 'Left-click' opens the next page if the right side of the view area is clicked and the previous page if the left side is clicked.
+  - 'Right-click' opens a context menu with some basic navigation options.
+  - 'Ctrl+Scroll wheel' to zoom in or zoom out the view.
