@@ -13,7 +13,7 @@
   - 'Ctrl++' and 'Ctrl+-': zoom in or zoom out the view. 'Ctrl+0' to reset it.
 - Mouse:
   - 'Scroll wheel': scroll the page up and down.
-  - 'Left-click': go to left (change page) if the right side of the view area is clicked and go to right (change page) if the left side is clicked.
+  - 'Left-click': go to right (change page) if the right side of the view area is clicked and go to left (change page) if the left side is clicked.
   - 'Right-click': open a context menu with some basic navigation options.
   - 'Ctrl+Scroll wheel': zoom in or zoom out the view.
 
