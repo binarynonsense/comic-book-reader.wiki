@@ -1,25 +1,29 @@
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/880faf14-8432-4555-8407-dfee2d402435)
+![Screenshot_20250124_161201](https://github.com/user-attachments/assets/f83a93ef-d989-4585-85c8-430a785c3626)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/f03f7cf8-97c9-477b-9fad-1c46ad5ca889)
+![Screenshot_20250124_161226](https://github.com/user-attachments/assets/ddc0d4b8-9da2-463e-a02e-76e333fd6625)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/dbe80147-78c3-40ce-9f75-8ddc0170ddbb)
+![Screenshot_20250124_161305](https://github.com/user-attachments/assets/00237a0f-554a-483c-a2ac-5437d873b4e9)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/b8b25f13-ab3f-4fc4-8928-81928288d28b)
+![Screenshot_20250124_161444](https://github.com/user-attachments/assets/72b6347c-dd08-43cc-83e0-46b014d041d6)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/a4dd280a-fdb7-4c01-8826-ce26034428cf)
+![Screenshot_20250124_161649](https://github.com/user-attachments/assets/05b9d2bf-277b-46bb-bad1-99e4921a924a)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/c0a5ba98-b5f4-4578-ba0b-5ef8cbb4ed86)
+![Screenshot_20250124_161821](https://github.com/user-attachments/assets/3b743830-a602-4bda-a7b0-6f09586b23ee)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/a6648408-9286-4dde-973d-59c97484f454)
+![Screenshot_20250124_161940](https://github.com/user-attachments/assets/892e2cd2-a2dc-46ab-89aa-3dfabae935a8)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/bd0c79b3-ee75-4151-9a83-4bf0b3f7fc2f)
+![Screenshot_20250124_162024](https://github.com/user-attachments/assets/19a11a6e-a4ac-4e5f-8c9c-723d60a52344)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/1acba204-242c-498b-9a44-9543d52b99b0)
+![Screenshot_20250124_162135](https://github.com/user-attachments/assets/471c80df-cc98-4a46-ac66-576416438348)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/3d4100b5-ba80-4a84-87c2-a39d68cba94c)
+![Screenshot_20250124_162210](https://github.com/user-attachments/assets/fff2e5df-d77a-4795-8405-575a294513e1)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/82a9bdf6-ba98-4889-92a7-852aca99dc61)
+![Screenshot_20250124_162311](https://github.com/user-attachments/assets/b0518494-952f-411e-8295-7997efd524d0)
 
-![image](https://github.com/binarynonsense/comic-book-reader/assets/8535921/b516e955-cade-4216-8ca6-80fe258fe5b5)
+![Screenshot_20250124_162338](https://github.com/user-attachments/assets/5db559a4-ae22-4d3b-b8c8-6edc31c03c00)
+
+![Screenshot_20250124_162424](https://github.com/user-attachments/assets/0dbe333a-2ff9-47a0-a556-e4289537876e)
+
+![Screenshot_20250124_162449](https://github.com/user-attachments/assets/76503f49-7e6d-4ff4-a0a7-f907c5e34a97)
 
 
