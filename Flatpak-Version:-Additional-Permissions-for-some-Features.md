@@ -1,5 +1,3 @@
-# Flatpak Version: Additional Permissions for some Features
-
 By default, Flatpak runs apps in a sandbox, preventing ACBR from seeing the real system stats when it tries to show some information about the battery level, memory and cpu usage... I could add the necessary permissions by default, but I try to restrict them as much as I can and let the user decide which one to grant for these type of features that are not a core part of the program.
 
 ## 1. System Monitor
