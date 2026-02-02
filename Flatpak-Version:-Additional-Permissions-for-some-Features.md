@@ -1,6 +1,6 @@
 By default, Flatpak runs apps in a sandbox, preventing ACBR from seeing the real system stats when it tries to show some information about the battery level, memory and cpu usage... I could add the necessary permissions by default, but I try to restrict them as much as I can and let the user decide which extra ones to grant for these type of features that are not a core part of the program.
 
-## 1. System Monitor
+## System Monitor
 
 If the system monitor shows inaccurate data or a warning icon:
 
@@ -19,7 +19,7 @@ Run this command:
 
 ---
 
-## 2. Accurate Battery Indicator
+## Battery Indicator
 
 If the battery indicator always shows 100%, no matter what the real level is:
 
