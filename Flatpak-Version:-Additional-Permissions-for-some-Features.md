@@ -21,20 +21,20 @@ Run this command:
 
 ## 2. Accurate Battery Indicator
 
-If the battery indicator always shows 100%, no matter what the real level is (I haven't tested this one yet):.
+If the battery indicator always shows 100%, no matter what the real level is:
 
 ### Using Flatseal (GUI)
 
-1. Open **Flatseal** and select **ACBR**.
-2. Scroll down to the **Device** section.
-3. Enable the **All devices** toggle.
-4. Restart ACBR.
+1. Open Flatseal and select **ACBR**.
+2. Scroll down to the **Bus talks** section.
+3. Under **System Bus**, add a new entry: `org.freedesktop.UPower`
+4. Restart **ACBR**.
 
 ### Using the Terminal (CLI)
 
 Run this command:
 
-`flatpak override --user --device=all com.binarynonsense.acbr`
+`flatpak override --user --system-talk-name=org.freedesktop.UPower com.binarynonsense.acbr`
 
 ---
 
