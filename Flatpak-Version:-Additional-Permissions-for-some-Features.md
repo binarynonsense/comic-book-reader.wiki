@@ -42,14 +42,14 @@ Run this command:
 
 If you want to go back to the default settings or undo these changes:
 
+### Using Flatseal (GUI)
+
+1. Open **Flatseal** and select **ACBR**.
+2. Click the **Reset** button at the top right corner of the window.
+
 ### Using the Terminal (CLI)
 
 Run the reset command to wipe all manual overrides:
 
 `flatpak override --user --reset com.binarynonsense.acbr`
-
-### Using Flatseal (GUI)
-
-1. Open **Flatseal** and select **ACBR**.
-2. Click the **Reset** button at the top right corner of the window.
  
