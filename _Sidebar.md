@@ -2,7 +2,7 @@
 - [01. Basic Controls & Gamepad Layout](https://github.com/binarynonsense/comic-book-reader/wiki/Basic-Controls-&-Gamepad-Layout)
 - [02. Screenshots](https://github.com/binarynonsense/comic-book-reader/wiki/Screenshots)
 - [03. Flatpak Version: Additional Permissions for some Features](https://github.com/binarynonsense/comic-book-reader/wiki/Flatpak-Version:-Additional-Permissions-for-some-Features#flatpak-version-additional-permissions-for-some-features)
-- [04. Flatpak Version: Converting Large Files Changing the Temp Folder](https://github.com/binarynonsense/comic-book-reader/wiki/Flatpak-Version:-Converting-Large-Files---Changing-the-Temp-Folder)
+- [04. Flatpak Version: Converting Large Files and Changing the Temp Folder](https://github.com/binarynonsense/comic-book-reader/wiki/Flatpak-Version:-Converting-Large-Files-and-Changing-the-Temp-Folder)
 - [05. Running ACBR on the Steam Deck](https://github.com/binarynonsense/comic-book-reader/wiki/Running-ACBR-on-the-Steam-Deck)
 - [06. Command Line Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Command-Line-Arguments)
 - [07. Steam Library Custom Art](https://github.com/binarynonsense/comic-book-reader/wiki/Steam-Library-Custom-Art)
