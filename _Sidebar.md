@@ -6,5 +6,5 @@
 - [05. Running ACBR on the Steam Deck](https://github.com/binarynonsense/comic-book-reader/wiki/Running-ACBR-on-the-Steam-Deck)
 - [06. Command Line Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Command-Line-Arguments)
 - [07. Steam Library Custom Art](https://github.com/binarynonsense/comic-book-reader/wiki/Steam-Library-Custom-Art)
-- [08. Unofficial Extensions](https://github.com/binarynonsense/comic-book-reader/wiki/Unofficial-Extensions)
+- [08. Unofficial Extensions (Enabling External Files)](https://github.com/binarynonsense/comic-book-reader/wiki/Unofficial-Extensions-(Enabling-External-Files))
 - [09. How to Enable Log Files for Bug Reports](https://github.com/binarynonsense/comic-book-reader/wiki/How-to-Enable-Log-Files-for-Bug-Reports)
