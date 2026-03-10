@@ -17,6 +17,10 @@ Run this command:
 
 `flatpak override --user --talk-name=org.freedesktop.Flatpak com.binarynonsense.acbr`
 
+### Note:
+
+This works on ACBR v3.18.0 onwards.
+
 ---
 
 ## System Monitor
