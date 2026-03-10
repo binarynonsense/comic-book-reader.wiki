@@ -1,12 +1,31 @@
 By default, Flatpak runs apps in a sandbox, preventing ACBR from seeing the real system stats when it tries to show some information about the battery level, memory and cpu usage... I could add the necessary permissions by default, but I try to restrict them as much as I can and let the user decide which extra ones to grant for these type of features that are not a core part of the program.
 
+## Third-Party Executables
+
+If you want ACBR to be able to find and use executables in your system's PATH (like rar or ffmpeg):
+
+### Using Flatseal (GUI)
+
+1. Open [Flatseal](https://flathub.org/en/apps/com.github.tchx84.Flatseal) and select **Acbr**.
+2. Scroll down to **Session Bus** and find the **Talk** section.
+3. Click the **+** button and add: `org.freedesktop.Flatpak`
+4. Restart ACBR.
+
+### Using the Terminal (CLI)
+
+Run this command:
+
+`flatpak override --user --talk-name=org.freedesktop.Flatpak com.binarynonsense.acbr`
+
+---
+
 ## System Monitor
 
 If the system monitor shows inaccurate data or a warning icon:
 
 ### Using Flatseal (GUI)
 
-1. Open [Flatseal](https://flathub.org/en/apps/com.github.tchx84.Flatseal) and select **Acbr**.
+1. Open Flatseal and select **Acbr**.
 2. Scroll down to **Session Bus** and find the **Talk** section.
 3. Click the **+** button and add: `org.freedesktop.Flatpak`
 4. Restart ACBR.
