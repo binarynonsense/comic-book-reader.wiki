@@ -8,7 +8,7 @@ To change the paths to third-party tools like ffmpeg or rar, so ACBR can find th
 
 Creating and modifying CBR files are disabled by default but can be enabled by pointing ACBR to the command-line tool rar from WinRAR.
 
-## Where to download it:
+### Where to download it:
 
 - Windows: https://www.win-rar.com/cmd-shell-mode.html?&L=0
 - Linux: use the version from your package manager of choice.
@@ -17,7 +17,7 @@ Creating and modifying CBR files are disabled by default but can be enabled by p
 
 If available, the ffmpeg and ffprobe executables are used in the Media Player to increase the number of formats and codecs it's able to reproduce and add additional features like video and audio tracks selection or embedded subtitles extraction.
 
-## Where to download it:
+### Where to download it:
 
 On Linux the best option is probably use the version from your package manager of choice, but for anyone looking for static versions for Windows or Linux:
 
