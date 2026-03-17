@@ -1,3 +1,5 @@
+Update: since version 3.18.0, the default temp folder should handle converting large files better but just in case:
+
 To successfully convert large files using the Flatpak version of ACBR, you may need to change the temporary folder. The Flatpak sandbox's default one is often restricted in size, which can lead to conversion failures when processing large archives.
 
 ### How to fix this:
