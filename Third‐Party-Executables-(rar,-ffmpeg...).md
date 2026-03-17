@@ -13,7 +13,7 @@ Creating and modifying CBR files are disabled by default but can be enabled by p
 
 # FFmpeg & ffprobe
 
-If available, the ffmpeg and ffprobe executables are used in the Media Player to increase the number of formats and codecs it's able to reproduce and add additional features like video and audio tracks selection or show one of the embedded subtitles.
+If available, the ffmpeg and ffprobe executables are used in the Media Player to increase the number of formats and codecs it's able to reproduce and add additional features like being able to select video and audio tracks or show one of the embedded subtitles.
 
 ### Where to download it:
 
