@@ -1,1 +1,1 @@
-- [Index](https://github.com/binarynonsense/comic-book-reader/wiki)
+- [Index Page](https://github.com/binarynonsense/comic-book-reader/wiki)
