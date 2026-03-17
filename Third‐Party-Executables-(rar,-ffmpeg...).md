@@ -4,9 +4,9 @@ To change the paths to third-party tools like ffmpeg or rar, so ACBR can find th
 
 <img width="1198" alt="image" src="https://github.com/user-attachments/assets/70f72145-4def-4897-aeee-de5c77b4e869" />
 
-# FFmpeg
+# FFmpeg & ffprobe
 
-If available, the ffmpeg (and ffprobe) executable is used in the Media Player increase the number of formats and codecs it's able to reproduce.
+If available, the ffmpeg and ffprobe executables are used in the Media Player to increase the number of formats and codecs it's able to reproduce and add additional features like video and audio tracks selection or embedded subtitles extraction.
 
 ## Where to download it:
 
