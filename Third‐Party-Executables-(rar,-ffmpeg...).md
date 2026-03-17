@@ -1,6 +1,6 @@
 # Third-Party Executables Preferences
 
-To change the paths to third-party tools like ffmpeg or rar, so ACBR can find them, go to the "Third-Party Executables" in the Preferences.
+To change the paths to third-party tools like ffmpeg or rar, so ACBR can find them, go to the "Third-Party Executables" section in the Preferences.
 
 <img width="1198" height="556" alt="image" src="https://github.com/user-attachments/assets/70f72145-4def-4897-aeee-de5c77b4e869" />
 
