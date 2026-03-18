@@ -11,7 +11,7 @@ Creating and modifying CBR files are disabled by default but can be enabled by p
 - Windows: https://www.win-rar.com/cmd-shell-mode.html?&L=0
 - Linux: use the version from your package manager of choice.
 
-# FFmpeg & ffprobe
+# ffmpeg & ffprobe
 
 If available, the ffmpeg and ffprobe executables are used in the Media Player to increase the number of formats and codecs it's able to reproduce and add additional features like being able to select video and audio tracks or show one of the embedded subtitles (if the file contains any).
 
