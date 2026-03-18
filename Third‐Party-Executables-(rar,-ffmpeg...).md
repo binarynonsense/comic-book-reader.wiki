@@ -17,7 +17,7 @@ If available, the ffmpeg and ffprobe executables are used in the Media Player to
 
 ### Where to download it:
 
-On Linux the best option is probably use the version from your package manager of choice, but for anyone looking for static versions for Windows or Linux:
+On Linux the best option is probably to use the version from your package manager of choice, but for anyone looking for static versions for Windows or Linux:
 
 - https://www.ffmpeg.org/
 - https://github.com/BtbN/FFmpeg-Builds/releases (I got the ones I tried in my tests from here)
