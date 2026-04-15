@@ -17,6 +17,10 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 
 - [Flatpak Version: Additional Permissions for some Features](https://github.com/binarynonsense/comic-book-reader/wiki/Flatpak-Version:-Additional-Permissions-for-some-Features#flatpak-version-additional-permissions-for-some-features)
 
+## Media Player
+
+- [Media Player: Launch in Stand Alone Mode (beta)](https://github.com/binarynonsense/comic-book-reader/wiki/Media-Player:-Launch-in-Stand-Alone-Mode)
+
 ## Steam Deck
 
 - [Running ACBR on the Steam Deck](https://github.com/binarynonsense/comic-book-reader/wiki/Running-ACBR-on-the-Steam-Deck)
