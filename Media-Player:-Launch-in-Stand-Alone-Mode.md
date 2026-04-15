@@ -1,6 +1,6 @@
 _Note: currently only available in the latest beta_
 
-ACBR can be launched in "Media Player Mode", which makes the media player run as if it was a stand alone application, without the Reader's main window.
+ACBR can be launched in "Media Player Mode", which makes the Media Player run as if it was a stand alone application, without the Reader's main window.
 
 ## Command Line Switch
 
