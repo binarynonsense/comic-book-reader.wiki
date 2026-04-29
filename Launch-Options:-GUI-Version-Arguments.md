@@ -22,4 +22,4 @@ Here's a list of currently available flags and options:
 
 Example:
 
-`./acbr-comic-book-reader --tool="cc" --output-format="cb7" --output-folder="C:\ACBR_Tests\CONVERTED" "C:\ACBR_Tests\comics\test.cbr" "C:\ACBR_Tests\comics\test.pdf"`
+`acbr-comic-book-reader --tool="cc" --output-format="cb7" --output-folder="C:\ACBR_Tests\CONVERTED" "C:\ACBR_Tests\comics\test.cbr" "C:\ACBR_Tests\comics\test.pdf"`
