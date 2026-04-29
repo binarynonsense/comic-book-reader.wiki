@@ -22,7 +22,7 @@ Convert test.cbr and test.pdf to cbz:
 
 Using the Linux version you'd type in the Terminal:
 
-`./acbr-comic-book-reader --tool="convert-comics" --output-format="cbz" --output-folder="/home/alvaro/comics/output/converted" "/home/alvaro/comics/input/test.cbr" "/home/alvaro/comics/input/test.pdf"`
+`./acbr-comic-book-reader --cli --tool="convert-comics" --output-format="cbz" --output-folder="/home/alvaro/comics/output/converted" "/home/alvaro/comics/input/test.cbr" "/home/alvaro/comics/input/test.pdf"`
 
 Using the Windows version you'd type in the Windows Powershell:
 
