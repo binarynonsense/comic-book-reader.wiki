@@ -9,9 +9,12 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 - [Third‐Party Executables (rar, ffmpeg...)](https://github.com/binarynonsense/comic-book-reader/wiki/Third%E2%80%90Party-Executables-(rar,-ffmpeg...))
 - [Unofficial Extensions (Enabling External Files)](https://github.com/binarynonsense/comic-book-reader/wiki/Unofficial-Extensions-(Enabling-External-Files))
 - [Basic Controls & Gamepad Layout](https://github.com/binarynonsense/comic-book-reader/wiki/Basic-Controls-&-Gamepad-Layout)
-- [Command Line Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Command-Line-Arguments)
 - [Changing the Temp Folder](https://github.com/binarynonsense/comic-book-reader/wiki/Changing-the-Temp-Folder)
 - [How to Enable Log Files for Bug Reports](https://github.com/binarynonsense/comic-book-reader/wiki/How-to-Enable-Log-Files-for-Bug-Reports)
+
+## Launch Options
+
+- [Launch Options: GUI Version Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Launch-Options:-GUI-Version-Arguments)
 
 ## Flatpak
 
