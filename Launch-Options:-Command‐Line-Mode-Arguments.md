@@ -16,11 +16,17 @@ The currently available tools are:
 - `"extract-comics"`
 - `"create-comic"`
 
-## Example:
+## Examples:
 
-Using the Linux version, to convert two files to cb7 you'd enter:
+Convert test.cbr and test.pdf to cbz:
 
-`./acbr-comic-book-reader --tool="convert-comics" --output-format="cb7" --output-folder="/home/alvaro/comics/output/converted" "/home/alvaro/comics/input/test.cbr" "/home/alvaro/comics/input/test.pdf"`
+Using the Linux version you'd type in the Terminal:
+
+`./acbr-comic-book-reader --tool="convert-comics" --output-format="cbz" --output-folder="/home/alvaro/comics/output/converted" "/home/alvaro/comics/input/test.cbr" "/home/alvaro/comics/input/test.pdf"`
+
+Using the Windows version you'd type in the Windows Powershell:
+
+`& '.\ACBR Comic Book Reader.exe' --cli --tool="convert-comics" --output-format="cbz" --output-folder="C:\alvaro\comics\output\converted" "C:\alvaro\comics\input\test.cbr" "C:\alvaro\comics\input\test.pdf"`
 
 ## Available Options:
 
