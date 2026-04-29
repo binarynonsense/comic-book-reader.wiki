@@ -2,6 +2,8 @@ The normal, GUI, version of ACBR can be launched using command-line arguments:
 
 `acbr-comic-book-reader [--flag(s)] [--option(s) [value]] [input_file_path(s)]`
 
+## Available Options
+
 Here's a list of currently available flags and options:
 
 - flags:
@@ -20,6 +22,6 @@ Here's a list of currently available flags and options:
      - action: sets the output folder to the provided value (if the selected tool has this option)
      - values: a valid folder path.
 
-Example:
+## Example
 
 `acbr-comic-book-reader --tool="cc" --output-format="cb7" --output-folder="C:\ACBR_Tests\CONVERTED" "C:\ACBR_Tests\comics\test.cbr" "C:\ACBR_Tests\comics\test.pdf"`
