@@ -1,12 +1,12 @@
 _Note: work in progress, currently not available (will be available in the next beta)_
 
-Using the `--cli` switch allows launching a version of some of the tools that runs directly through the command line rather than the graphical user interface.
+Using the `--cli` flag allows launching a version of some of the tools that runs directly through the command line rather than the graphical user interface.
 
 `executable --cli [--flag(s)] [--option(s)="[value]"] [input_file_path(s)]`
 
 ## Tools:
 
-To select the tool to execute use the `--tool` option, for example:
+To select which tool to run use the `--tool` option, for example:
 
 `--tool="convert-comics"`
 
