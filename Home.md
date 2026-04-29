@@ -14,6 +14,7 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 
 ## Launch Options
 
+- [Launch Options: Command‐Line Version Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Launch-Options:-Command%E2%80%90Line-Version-Arguments)
 - [Launch Options: GUI Version Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Launch-Options:-GUI-Version-Arguments)
 
 ## Flatpak
