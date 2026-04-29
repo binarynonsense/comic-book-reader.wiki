@@ -4,7 +4,7 @@ ACBR can be launched in "Media Player Mode". In this mode it only shows the Medi
 
 ## Command Line Switch
 
-To launch it in this mode, you can use the command line switch:
+To launch it in this mode, you can use the command line flag:
 
 `--player`
 
