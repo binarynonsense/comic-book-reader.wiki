@@ -24,4 +24,6 @@ Here's a list of currently available flags and options:
 
 ## Example
 
-`acbr-comic-book-reader --tool="cc" --output-format="cb7" --output-folder="C:\ACBR_Tests\CONVERTED" "C:\ACBR_Tests\comics\test.cbr" "C:\ACBR_Tests\comics\test.pdf"`
+Using the Windows version you'd type in the Windows Powershell:
+
+`& '.\ACBR Comic Book Reader.exe' --cli --tool="cc" --output-format="cbz" --output-folder="C:\alvaro\comics\output\converted" "C:\alvaro\comics\input\test.cbr" "C:\alvaro\comics\input\test.pdf`
