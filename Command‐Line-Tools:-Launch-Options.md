@@ -20,11 +20,11 @@ The currently available tools are:
 
 Convert test.cbr and test.pdf to cbz:
 
-Using the Linux version you'd type in the Terminal:
+Using the Linux version, you'd type in the Terminal:
 
 `./acbr-comic-book-reader --cli --tool="convert-comics" --output-format="cbz" --output-folder="/home/alvaro/comics/output/converted" "/home/alvaro/comics/input/test.cbr" "/home/alvaro/comics/input/test.pdf"`
 
-Using the Windows version you'd type in the Windows Powershell:
+Using the Windows version, you'd type in the Windows Powershell:
 
 `& '.\ACBR Comic Book Reader.exe' --cli --tool="convert-comics" --output-format="cbz" --output-folder="C:\alvaro\comics\output\converted" "C:\alvaro\comics\input\test.cbr" "C:\alvaro\comics\input\test.pdf"`
 
