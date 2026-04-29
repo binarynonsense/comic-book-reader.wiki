@@ -18,7 +18,7 @@ The currently available tools are:
 
 ## Examples:
 
-Convert test.cbr and test.pdf to cbz:
+Convert _test.cbr_ and _test.pdf_ to _cbz_:
 
 Using the Linux version, you'd type in the Terminal:
 
