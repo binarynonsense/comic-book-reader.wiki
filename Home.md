@@ -24,7 +24,7 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 
 ## Media Player
 
-- [Media Player: Launch in Stand Alone Mode (beta)](https://github.com/binarynonsense/comic-book-reader/wiki/Media-Player:-Launch-in-Stand-Alone-Mode)
+- [Media Player: Launch in Stand Alone Mode](https://github.com/binarynonsense/comic-book-reader/wiki/Media-Player:-Launch-in-Stand-Alone-Mode)
 
 ## Steam Deck
 
