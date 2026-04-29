@@ -12,14 +12,15 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 - [Changing the Temp Folder](https://github.com/binarynonsense/comic-book-reader/wiki/Changing-the-Temp-Folder)
 - [How to Enable Log Files for Bug Reports](https://github.com/binarynonsense/comic-book-reader/wiki/How-to-Enable-Log-Files-for-Bug-Reports)
 
-## Launch Options
-
-- [Launch Options: Command‐Line Mode Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Launch-Options:-Command%E2%80%90Line-Mode-Arguments)
-- [Launch Options: GUI Mode Arguments](https://github.com/binarynonsense/comic-book-reader/wiki/Launch-Options:-GUI-Mode-Arguments)
-
 ## Flatpak
 
 - [Flatpak Version: Additional Permissions for some Features](https://github.com/binarynonsense/comic-book-reader/wiki/Flatpak-Version:-Additional-Permissions-for-some-Features#flatpak-version-additional-permissions-for-some-features)
+
+## Tools
+
+- [Command‐Line Tools: Launch Options](https://github.com/binarynonsense/comic-book-reader/wiki/Command%E2%80%90Line-Tools:-Launch-Options)
+- [Graphical Tools: Launch Options](https://github.com/binarynonsense/comic-book-reader/wiki/Graphical-Tools:-Launch-Options)
+
 
 ## Media Player
 
