@@ -1,6 +1,6 @@
 _Note: work in progress, currently not available (will be available in the next beta)_
 
-ACBR allows some of its tools to be launched in Command-Line mode using the `--cli` switch. In this mode those tools work as command line programs, without launching the graphical interface and getting any custom options from the provided arguments:
+Using the `--cli` switch allows launching a version of some of the tools that runs directly through the command line rather than the graphical user interface.
 
 `executable --cli [--flag(s)] [--option(s)="[value]"] [input_file_path(s)]`
 
