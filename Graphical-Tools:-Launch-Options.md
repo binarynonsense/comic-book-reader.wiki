@@ -1,6 +1,6 @@
 The normal, GUI, version of ACBR can be launched using command-line arguments:
 
-`acbr-comic-book-reader [--flag(s)] [--option(s) [value]] [input_file_path(s)]`
+`executable [--flag(s)] [--option(s) [value]] [input_file_path(s)]`
 
 ## Available Options
 
