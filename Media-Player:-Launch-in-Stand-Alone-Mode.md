@@ -2,7 +2,7 @@ _Note: currently only available in the latest beta_
 
 ACBR can be launched in "Media Player Mode". In this mode it only shows the Media Player, as if it was a stand alone application, without the Reader or other tools.
 
-## Command Line Switch
+## Command Line Flag
 
 To launch it in this mode, you can use the command line flag:
 
