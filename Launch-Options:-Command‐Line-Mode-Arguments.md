@@ -1,6 +1,6 @@
 _Note: work in progress, currently not available (will be available in the next beta)_
 
-ACBR allows some tools to be launched in Command-Line mode using the `--cli` switch. In this mode the tools work as command line programs, without launching the graphical interface:
+ACBR allows some of its tools to be launched in Command-Line mode using the `--cli` switch. In this mode those tools work as command line programs, without launching the graphical interface and getting all the options from the provided arguments:
 
 `acbr-comic-book-reader --cli [--flag(s)] [--option(s)="[value]"] [input_file_path(s)]`
 
