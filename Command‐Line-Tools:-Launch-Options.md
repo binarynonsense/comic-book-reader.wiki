@@ -1,5 +1,3 @@
-_Note: currently only available in the latest beta_
-
 Using the `--cli` flag allows launching a version of some of the tools that runs directly through the command line rather than the graphical user interface.
 
 `executable --cli [--flag(s)] [--option(s)="[value]"] [input_file_path(s)]`
