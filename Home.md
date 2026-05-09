@@ -1,6 +1,5 @@
-![logoonly](https://github.com/binarynonsense/comic-book-reader/assets/8535921/b77e0aa2-aa29-45c2-b5ab-a7c749b6e315)
-
-
+<img alt="git_banner" src="https://github.com/user-attachments/assets/4598d889-7f3d-4d77-ace9-49465b6b725f" />
+<p>&nbsp;</p>
 Welcome to the wiki for "ACBR - Comic Book Reader"!
 
 ## General
