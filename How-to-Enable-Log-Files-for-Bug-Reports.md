@@ -4,4 +4,4 @@ Once enabled, ACBR will create a log file of the session, acbr.log, every time y
 
 <img width="1235" alt="image" src="https://github.com/user-attachments/assets/a94f903c-11d0-40a5-8319-8c89091ad8f5" />
 
-When reporting a bug in the issues, you can then copy the contents of the log file of a session that had the bug, so it's easier to debug (but only copy its contents after closing ACBR when the error occurs, as the log file is only created/updated when closing the app).
+When reporting a bug in the issues, you can then copy the contents of the log file of a session that had the bug, so it's easier to debug (but only copy the file or its contents after closing ACBR when the error occurs, as the log file is only created/updated when closing the app).
