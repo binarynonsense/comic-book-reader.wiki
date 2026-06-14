@@ -202,16 +202,6 @@ Using the Windows version, you'd type in the Windows Powershell:
     default value:
       "3056"
 
---input-pdf-extraction-lib
-    arguments:  value
-    default value:
-      "default"
-    valid values:
-      "default"
-      "mupdf"
-      "pdfjs_older"
-      "pdfjs_newer"
-
 --output-pdf-creation-method
     arguments:  value
     default value:
