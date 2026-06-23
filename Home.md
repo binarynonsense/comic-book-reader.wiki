@@ -13,7 +13,7 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 
 ## Flatpak
 
-- [Flatpak Version: Additional Permissions for some Features](https://github.com/binarynonsense/comic-book-reader/wiki/Flatpak-Version:-Additional-Permissions-for-some-Features#flatpak-version-additional-permissions-for-some-features)
+- [Flatpak Version: Additional Permissions for some Features](https://github.com/binarynonsense/comic-book-reader/wiki/Flatpak-Version:-Additional-Permissions-for-some-Features)
 
 ## Tools
 
