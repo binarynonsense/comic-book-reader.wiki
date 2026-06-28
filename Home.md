@@ -9,6 +9,7 @@ Welcome to the wiki for "ACBR - Comic Book Reader"!
 - [Unofficial Extensions (Enabling External Files)](https://github.com/binarynonsense/comic-book-reader/wiki/Unofficial-Extensions-(Enabling-External-Files))
 - [Basic Controls & Gamepad Layout](https://github.com/binarynonsense/comic-book-reader/wiki/Basic-Controls-&-Gamepad-Layout)
 - [Changing the Temp Folder](https://github.com/binarynonsense/comic-book-reader/wiki/Changing-the-Temp-Folder)
+- [Portable Mode](https://github.com/binarynonsense/comic-book-reader/wiki/Portable-Mode)
 - [How to Enable Log Files for Bug Reports](https://github.com/binarynonsense/comic-book-reader/wiki/How-to-Enable-Log-Files-for-Bug-Reports)
 
 ## Flatpak
