@@ -1,1 +1,1 @@
-To enable the portable mode in ACBR create a file named _portable.txt_ in the same folder as the executable. This will make ACBR store all its configuration files in that folder instead of the default system-level user data one.
+To enable the portable mode in ACBR create a file named _portable.txt_ in the same folder as the executable. This will make ACBR store all its configuration files in that folder instead of the default system-level one.
