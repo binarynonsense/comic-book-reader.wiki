@@ -61,31 +61,6 @@ Run this command:
 
 ---
 
-## Saving Servers in the Server Browser
-
-Safe storage is needed to save a server's data in the 'Saved Servers' list of the 'Server Browser' and needs extra permissions to work:
-
-### Using Flatseal (GUI)
-
-1. Open Flatseal and select **Acbr**.
-2. Scroll down to the **Bus talks** section.
-3. Under **Session Bus**, add a new entry depending on your desktop:
-   * **KDE Plasma:** `org.kde.kwalletd5`
-   * **GNOME / XFCE / Cinnamon:** `org.freedesktop.secrets`
-4. Restart **ACBR**.
-
-### Using the Terminal (CLI)
-
-Run the command corresponding to your desktop environment:
-
-* **KDE Plasma:**
-  `flatpak override --user --talk-name=org.kde.kwalletd5 com.binarynonsense.acbr`
-
-* **GNOME / XFCE / Cinnamon:**
-  `flatpak override --user --talk-name=org.freedesktop.secrets com.binarynonsense.acbr`
-
----
-
 ## How to remove these permissions
 
 If you want to go back to the default settings or undo these changes:
