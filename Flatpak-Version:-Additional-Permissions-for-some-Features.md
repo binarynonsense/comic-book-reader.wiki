@@ -6,7 +6,7 @@ If you want ACBR to be able to find and use executables in your system's PATH (l
 
 ### Using Flatseal (GUI)
 
-1. Open [Flatseal](https://flathub.org/en/apps/com.github.tchx84.Flatseal) and select **Acbr**.
+1. Open [Flatseal](https://flathub.org/en/apps/com.github.tchx84.Flatseal) and select **ACBR**.
 2. Scroll down to **Session Bus** and find the **Talk** section.
 3. Click the **+** button and add: `org.freedesktop.Flatpak`
 4. Restart ACBR.
@@ -29,7 +29,7 @@ If the system monitor shows inaccurate data or a warning icon:
 
 ### Using Flatseal (GUI)
 
-1. Open Flatseal and select **Acbr**.
+1. Open Flatseal and select **ACBR**.
 2. Scroll down to **Session Bus** and find the **Talk** section.
 3. Click the **+** button and add: `org.freedesktop.Flatpak`
 4. Restart ACBR.
@@ -48,7 +48,7 @@ If the battery indicator always shows 100%, no matter what the real level is:
 
 ### Using Flatseal (GUI)
 
-1. Open Flatseal and select **Acbr**.
+1. Open Flatseal and select **ACBR**.
 2. Scroll down to the **Bus talks** section.
 3. Under **System Bus**, add a new entry: `org.freedesktop.UPower`
 4. Restart **ACBR**.
