@@ -51,7 +51,7 @@ If the battery indicator always shows 100%, no matter what the real level is:
 1. Open Flatseal and select **ACBR**.
 2. Scroll down to the **Bus talks** section.
 3. Under **System Bus**, add a new entry: `org.freedesktop.UPower`
-4. Restart **ACBR**.
+4. Restart ACBR.
 
 ### Using the Terminal (CLI)
 
